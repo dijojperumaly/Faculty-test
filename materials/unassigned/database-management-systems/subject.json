@@ -1,0 +1,24 @@
+{
+  "subjectName": "Database Management Systems",
+  "subjectCode": null,
+  "academicYear": "unassigned",
+  "branch": "unassigned",
+  "semester": "unassigned",
+  "scheme": null,
+  "description": "Database concepts, relational databases and SQL.",
+  "modulesConfirmed": false,
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Module 1"
+    },
+    {
+      "id": "module-02",
+      "name": "Module 2"
+    },
+    {
+      "id": "module-03",
+      "name": "Module 3"
+    }
+  ]
+}

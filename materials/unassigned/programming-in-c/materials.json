@@ -1,0 +1,34 @@
+{
+  "materials": [
+    {
+      "title": "Structure of a C Program: Demo Notes",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Lecture Notes",
+      "file": "modules/module-01/c-program-structure-notes.md",
+      "description": "Demonstration material. Short demonstration notes on the layout of a C program."
+    },
+    {
+      "title": "Module 1 Practice Questions",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Practice Questions",
+      "file": "modules/module-01/practice-questions.txt",
+      "description": "Demonstration material. Warm-up questions on basic C."
+    },
+    {
+      "title": "Assignment 1: Operators and Loops",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Demonstration material. Practice problems on operators and loops."
+    },
+    {
+      "title": "Average of N Numbers",
+      "category": "sample-programs",
+      "type": "Sample Program",
+      "file": "sample-programs/average.c",
+      "description": "Demonstration material. Reads N numbers and prints their average."
+    }
+  ]
+}

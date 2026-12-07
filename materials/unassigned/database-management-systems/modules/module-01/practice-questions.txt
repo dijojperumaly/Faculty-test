@@ -1,0 +1,6 @@
+DEMONSTRATION MATERIAL - not an official resource
+
+1. Differentiate between a file system and a DBMS.
+2. Define primary key, candidate key and foreign key with examples.
+3. What is data independence?
+4. List the advantages of using a relational database.

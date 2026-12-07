@@ -1,0 +1,6 @@
+DEMONSTRATION MATERIAL - not an official resource
+
+1. Write a program to swap two numbers without a temporary variable.
+2. Print the multiplication table of a number entered by the user.
+3. Count the vowels in a string.
+4. Check whether a number is prime.

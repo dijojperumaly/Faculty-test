@@ -1,0 +1,34 @@
+{
+  "materials": [
+    {
+      "title": "Python Basics: Demo Notes",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Lecture Notes",
+      "file": "modules/module-01/python-basics-notes.md",
+      "description": "Demonstration material. Short demonstration notes on variables, input and control flow."
+    },
+    {
+      "title": "Module 1 Practice Questions",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Practice Questions",
+      "file": "modules/module-01/practice-questions.txt",
+      "description": "Demonstration material. Warm-up questions on basic Python."
+    },
+    {
+      "title": "Assignment 1: Lists and Functions",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Demonstration material. Practice problems on lists and functions."
+    },
+    {
+      "title": "Factorial Program",
+      "category": "sample-programs",
+      "type": "Sample Program",
+      "file": "sample-programs/factorial.py",
+      "description": "Demonstration material. Iterative factorial with input checking."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "materials": [
+    {
+      "title": "Relational Model: Demo Notes",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Lecture Notes",
+      "file": "modules/module-01/relational-model-notes.md",
+      "description": "Demonstration material. Short demonstration notes on tables, keys and relations."
+    },
+    {
+      "title": "Module 1 Practice Questions",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Practice Questions",
+      "file": "modules/module-01/practice-questions.txt",
+      "description": "Demonstration material. Warm-up questions on database concepts."
+    },
+    {
+      "title": "Assignment 1: Basic SQL Queries",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Demonstration material. Practice queries using the sample students.sql script."
+    },
+    {
+      "title": "Students and Departments (SQL)",
+      "category": "sample-programs",
+      "type": "Sample Program",
+      "file": "sample-programs/students.sql",
+      "description": "Demonstration material. Creates two small tables and inserts sample rows."
+    }
+  ]
+}

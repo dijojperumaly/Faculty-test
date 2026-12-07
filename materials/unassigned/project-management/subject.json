@@ -1,0 +1,24 @@
+{
+  "subjectName": "Project Management",
+  "subjectCode": null,
+  "academicYear": "unassigned",
+  "branch": "unassigned",
+  "semester": "unassigned",
+  "scheme": null,
+  "description": "Fundamentals of project planning, execution and management.",
+  "modulesConfirmed": false,
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Module 1"
+    },
+    {
+      "id": "module-02",
+      "name": "Module 2"
+    },
+    {
+      "id": "module-03",
+      "name": "Module 3"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "subjects": [
+    {
+      "id": "unassigned-programming-in-python-lab",
+      "academicYear": "unassigned",
+      "branch": "unassigned",
+      "semester": "unassigned",
+      "subjectName": "Programming in Python Lab",
+      "subjectCode": null,
+      "path": "materials/unassigned/programming-in-python-lab/"
+    },
+    {
+      "id": "unassigned-programming-in-c",
+      "academicYear": "unassigned",
+      "branch": "unassigned",
+      "semester": "unassigned",
+      "subjectName": "Programming in C",
+      "subjectCode": null,
+      "path": "materials/unassigned/programming-in-c/"
+    },
+    {
+      "id": "unassigned-database-management-systems",
+      "academicYear": "unassigned",
+      "branch": "unassigned",
+      "semester": "unassigned",
+      "subjectName": "Database Management Systems",
+      "subjectCode": null,
+      "path": "materials/unassigned/database-management-systems/"
+    },
+    {
+      "id": "unassigned-project-management",
+      "academicYear": "unassigned",
+      "branch": "unassigned",
+      "semester": "unassigned",
+      "subjectName": "Project Management",
+      "subjectCode": null,
+      "path": "materials/unassigned/project-management/"
+    }
+  ]
+}

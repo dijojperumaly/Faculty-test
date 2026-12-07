@@ -1,0 +1,34 @@
+{
+  "materials": [
+    {
+      "title": "Project Lifecycle: Demo Notes",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Lecture Notes",
+      "file": "modules/module-01/project-lifecycle-notes.md",
+      "description": "Demonstration material. Short demonstration notes on the phases of a project."
+    },
+    {
+      "title": "Module 1 Practice Questions",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Practice Questions",
+      "file": "modules/module-01/practice-questions.txt",
+      "description": "Demonstration material. Warm-up questions on project basics."
+    },
+    {
+      "title": "Assignment 1: Mini Project Plan",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Demonstration material. Prepare a simple plan for a small software project."
+    },
+    {
+      "title": "Project Charter Template",
+      "category": "additional-resources",
+      "type": "Template",
+      "file": "additional-resources/project-charter-template.md",
+      "description": "Demonstration material. Blank project charter outline for classroom use."
+    }
+  ]
+}
